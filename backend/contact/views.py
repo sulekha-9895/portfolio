@@ -8,6 +8,9 @@ from django.core.exceptions import ValidationError
 from django.utils.decorators import method_decorator
 from django.views.decorators.http import require_POST
 import json
+import logging
+
+logger = logging.getLogger(__name__)
 
 from .models import ContactMessage
 
@@ -60,7 +63,9 @@ def submit_contact(request):
         }, status=400)
 
     except Exception:
-        return JsonResponse({
-            'success': False,
-            'message': 'Something went wrong. Please try again.'
-        }, status=500)
+    
+     logger.exception("Contact form submission failed")
+     return JsonResponse({
+         'success': False,
+         'message': 'Something went wrong. Please try again.'
+     }, status=500)

@@ -109,7 +109,7 @@ const submitContact = async (e) => {
 
   try {
     const response = await fetch(
-      "http://localhost:8000/api/contact/submit/",
+     "https://sulekha-portfolio-backend.onrender.com/api/contact/submit/",
       {
         method: "POST",
         headers: {

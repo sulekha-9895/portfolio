@@ -13,7 +13,7 @@ const profile = {
   location: " Kochi,Kerala, India",
   email: "sulekhavh9895@gmail.com",
   linkedin: "https://www.linkedin.com/in/sulekha-v-h",
-  github: "https://github.com/",
+  github: "https://github.com/sulekha-9895",
   photo: "/profile.jpg", // Put your professional photo in the public folder and name it profile.jpg
   resume: "/Suluu-CV.pdf", // Put your CV PDF in the public folder and name it Suluu-CV.pdf
   intro: "I am a BCA graduate interested in building useful, user-friendly web applications. I enjoy learning new technologies and turning ideas into practical projects."
